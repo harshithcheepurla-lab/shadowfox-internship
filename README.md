@@ -2,7 +2,7 @@
 
 My personal portfolio website created for the ShadowFox Frontend Developer Internship (Beginner Level). Built with vanilla HTML, CSS, and JavaScript to showcase my projects, technical skills, and background.
 
-**Live Site:** https://harshithcheepurla-lab.github.io/shadowfox-portofolio/
+**Live Site:** https://harshithcheepurla-lab.github.io/shadowfox-portofolio
 
 ## What's Inside
 
