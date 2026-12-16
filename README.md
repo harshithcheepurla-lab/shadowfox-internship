@@ -2,6 +2,10 @@
 
 A responsive frontend e-commerce storefront built for **VERDANT**, a botanical skincare brand focused on daily barrier-repair formulations. The project covers the core customer journey from landing on the homepage to filtering products, inspecting ingredients and usage instructions, and managing items in a persistent shopping bag.
 
+Live Website
+
+  https://harshithcheepurla-lab.github.io/verdant-skincare-store/](https://harshithcheepurla-lab.github.io/verdant-skincare-store/)
+
 ## Features
 
 - **Brand Homepage (`index.html`):** Includes an announcement bar, sticky navigation, hero section, featured bestsellers grid, and a brand philosophy section.
