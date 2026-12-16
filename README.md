@@ -4,7 +4,7 @@ A responsive frontend e-commerce storefront built for **VERDANT**, a botanical s
 
 Live Website
 
-  https://harshithcheepurla-lab.github.io/verdant-skincare-store/](https://harshithcheepurla-lab.github.io/verdant-skincare-store/)
+  https://harshithcheepurla-lab.github.io/verdant-skincare-store/]
 
 ## Features
 
