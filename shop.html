@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All | VERDANT Botanical Skincare</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">Complimentary shipping on orders over $50 • Clean &amp; Cruelty-Free</div>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">VERDANT</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="active">Shop All</a>
+      <a href="index.html#philosophy">Our Philosophy</a>
+    </nav>
+    <button class="cart-btn" onclick="openCart()">Bag (<span id="cart-count">0</span>)</button>
+  </header>
+
+  <main class="section">
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">The Complete Apothecary</span>
+        <h2>All Formulations</h2>
+      </div>
+      <div class="filters">
+        <button class="filter-btn active" data-category="All">All</button>
+        <button class="filter-btn" data-category="Cleansers">Cleansers</button>
+        <button class="filter-btn" data-category="Serums">Serums</button>
+        <button class="filter-btn" data-category="Moisturizers">Moisturizers</button>
+      </div>
+    </div>
+
+    <div class="product-grid" id="shop-grid"></div>
+  </main>
+
+  <footer>© 2026 VERDANT Botanical Skincare. Designed &amp; built for storefront showcase.</footer>
+
+  <!-- Slide-out Cart -->
+  <div class="cart-overlay" id="cart-overlay" onclick="closeCart()"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3>Your Bag</h3>
+      <button class="close-cart" onclick="closeCart()">×</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">$0.00</span>
+      </div>
+      <button class="btn-primary" style="width:100%;" onclick="checkoutDemo()">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
