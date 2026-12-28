@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlowGrid — Streamline Your Team's Workflow</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Flow<span>Grid</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#features">Features</a>
+        <a href="#workflow">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#demo" class="btn btn-primary nav-cta">Book a Demo</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">Trusted by 2,500+ product teams</span>
+        <h1>Ship projects faster without the status-meeting chaos.</h1>
+        <p>FlowGrid brings tasks, timelines, and client approvals into one clean workspace so your team always knows what to build next.</p>
+        <div class="hero-actions">
+          <a href="#demo" class="btn btn-primary">Book a Live Demo</a>
+          <a href="#pricing" class="btn btn-outline">View Pricing</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="mock-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="mock-title">Q1 Product Launch</span>
+        </div>
+        <div class="mock-body">
+          <div class="mock-row"><span>UI Architecture Review</span><span class="status done">Done</span></div>
+          <div class="mock-row"><span>Responsive Layout QA</span><span class="status progress">In Progress</span></div>
+          <div class="mock-row"><span>Client Sign-off & Deploy</span><span class="status pending">Up Next</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Everything your team needs to stay aligned</h2>
+        <p>Designed to cut clutter and keep focus on high-impact work.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Smart Sprint Boards</h3>
+          <p>Organize tasks by priority, owner, and deadline with zero setup overhead.</p>
+        </div>
+        <div class="card">
+          <h3>Client Approval Links</h3>
+          <p>Share live progress views with clients so they can approve deliverables in one click.</p>
+        </div>
+        <div class="card">
+          <h3>Automated Weekly Digests</h3>
+          <p>Replace Monday status calls with automatic summaries of completed work and blockers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Workflow Section -->
+  <section id="workflow" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Up and running in 3 simple steps</h2>
+      </div>
+      <div class="grid-3">
+        <div class="step-card">
+          <span class="step-num">01</span>
+          <h3>Import Your Brief</h3>
+          <p>Turn client requirements into structured milestones in seconds.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">02</span>
+          <h3>Assign & Track</h3>
+          <p>Everyone sees their exact deliverables and deadlines in one view.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">03</span>
+          <h3>Deliver On Time</h3>
+          <p>Export client-ready reports and ship with confidence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Pricing Section -->
+  <section id="pricing" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Simple, transparent pricing</h2>
+        <p>Switch between monthly and yearly billing to save 20%.</p>
+        <div class="billing-toggle">
+          <span>Monthly</span>
+          <label class="switch">
+            <input type="checkbox" id="billingToggle" />
+            <span class="slider"></span>
+          </label>
+          <span>Yearly <strong>(Save 20%)</strong></span>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card pricing-card">
+          <h3>Starter</h3>
+          <p class="price"><span class="amount" data-monthly="19" data-yearly="15">$19</span>/mo</p>
+          <ul>
+            <li>Up to 5 team members</li>
+            <li>Unlimited task boards</li>
+            <li>Email support</li>
+          </ul>
+          <a href="#demo" class="btn btn-outline full-width">Get Started</a>
+        </div>
+
+        <div class="card pricing-card featured">
+          <span class="popular-tag">Most Popular</span>
+          <h3>Pro Team</h3>
+          <p class="price"><span class="amount" data-monthly="49" data-yearly="39">$49</span>/mo</p>
+          <ul>
+            <li>Up to 25 team members</li>
+            <li>Client approval portals</li>
+            <li>Automated weekly digests</li>
+          </ul>
+          <a href="#demo" class="btn btn-primary full-width">Start Free Trial</a>
+        </div>
+
+        <div class="card pricing-card">
+          <h3>Enterprise</h3>
+          <p class="price"><span class="amount" data-monthly="99" data-yearly="79">$99</span>/mo</p>
+          <ul>
+            <li>Unlimited team members</li>
+            <li>Custom security & SSO</li>
+            <li>Dedicated account manager</li>
+          </ul>
+          <a href="#demo" class="btn btn-outline full-width">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="section section-alt">
+    <div class="container faq-container">
+      <div class="section-header">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Do I need a credit card to book a demo? <span>+</span></button>
+        <div class="faq-answer"><p>No. Our live demos and 14-day trials are completely free with no card required.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Can we switch plans later? <span>+</span></button>
+        <div class="faq-answer"><p>Yes, you can upgrade, downgrade, or switch between monthly and yearly billing anytime.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Demo Request / CTA Form -->
+  <section id="demo" class="section">
+    <div class="container demo-box">
+      <div class="demo-text">
+        <h2>Ready to see FlowGrid in action?</h2>
+        <p>Book a 15-minute walkthrough tailored to your team's workflow.</p>
+      </div>
+      <form id="demoForm" class="demo-form" novalidate>
+        <input type="text" id="name" placeholder="Your Full Name" required />
+        <input type="email" id="email" placeholder="Work Email" required />
+        <select id="teamSize" required>
+          <option value="">Select Team Size</option>
+          <option value="1-5">1–5 people</option>
+          <option value="6-25">6–25 people</option>
+          <option value="26+">26+ people</option>
+        </select>
+        <button type="submit" class="btn btn-primary full-width">Request Demo</button>
+        <p id="formMessage" class="form-message"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 FlowGrid Inc. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#demo">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
