@@ -9,7 +9,7 @@ Three frontend projects, one for each internship level.
 
 | Level | Project | Live Demo | Code |
 |---|---|---|---|
-| 🟢 Beginner | Personal Portfolio | [Visit]([https://harshithcheepurla-lab.github.io/shadowfox-portofolio)
+| 🟢 Beginner | Personal Portfolio | [Visit](https://harshithcheepurla-lab.github.io/shadowfox-portofolio)
 | 🟡 Intermediate | Verdant Skincare Store | [Visit](https://harshithcheepurla-lab.github.io/verdant-skincare-store/)) 
 | 🔴 Advanced | Advanced Frontend Project | [Visit](https://harshithcheepurla-lab.github.io/advanced-frontend-project/) |
 
