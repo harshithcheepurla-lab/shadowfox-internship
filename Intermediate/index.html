@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VERDANT | Botanical Barrier Skincare</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">Complimentary shipping on orders over $50 • Clean &amp; Cruelty-Free</div>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">VERDANT</a>
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="shop.html">Shop All</a>
+      <a href="#philosophy">Our Philosophy</a>
+    </nav>
+    <button class="cart-btn" onclick="openCart()">Bag (<span id="cart-count">0</span>)</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="eyebrow">Small-Batch Botanical Formulations</span>
+        <h1>Quiet, restorative care for your skin barrier.</h1>
+        <p>Thoughtfully formulated with cold-pressed plant actives, clinical humectants, and zero synthetic fragrance to bring stressed skin back into balance.</p>
+        <a href="shop.html" class="btn-primary">Explore the Collection</a>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80" alt="Verdant Botanical Serum">
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">Daily Essentials</span>
+          <h2>Community Favorites</h2>
+        </div>
+        <a href="shop.html" class="btn-outline" style="flex:none; padding:0.6rem 1.4rem;">View All Products →</a>
+      </div>
+      <div class="product-grid" id="featured-grid"></div>
+    </section>
+
+    <section class="philosophy" id="philosophy">
+      <div class="philosophy-inner">
+        <div class="pillar">
+          <span class="eyebrow">01 / Formulation</span>
+          <h3>Barrier-First Science</h3>
+          <p>Every formula pairs soothing botanical extracts with proven ceramides and humectants at skin-compatible pH levels.</p>
+        </div>
+        <div class="pillar">
+          <span class="eyebrow">02 / Transparency</span>
+          <h3>100% Full Ingredient Disclosure</h3>
+          <p>No hidden fragrance blends, drying alcohols, or unnecessary fillers—just purposeful actives listed clearly on every label.</p>
+        </div>
+        <div class="pillar">
+          <span class="eyebrow">03 / Packaging</span>
+          <h3>Recyclable Amber Glass</h3>
+          <p>Housed in UV-protective glass bottles to preserve delicate plant antioxidants without heavy synthetic preservatives.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 VERDANT Botanical Skincare. Designed &amp; built for storefront showcase.</footer>
+
+  <!-- Slide-out Cart -->
+  <div class="cart-overlay" id="cart-overlay" onclick="closeCart()"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3>Your Bag</h3>
+      <button class="close-cart" onclick="closeCart()">×</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">$0.00</span>
+      </div>
+      <button class="btn-primary" style="width:100%;" onclick="checkoutDemo()">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
